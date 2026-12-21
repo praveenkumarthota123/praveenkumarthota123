@@ -6,6 +6,8 @@
 
 *Building accessible, responsive and maintainable web experiences.*
 
+**[Visit my personal portfolio →](https://praveenkumarthota123.github.io/)**
+
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/praveen-kumar-thota-484bb8225/) [![GitHub](https://img.shields.io/badge/GitHub-Portfolio-24292F?style=for-the-badge&logo=github&logoColor=white)](https://github.com/praveenkumarthota123)
 
 </div>
@@ -61,7 +63,7 @@ Worked on AI evaluation and data annotation assignments across **Handshake AI, O
 
 ## Featured frontend projects
 
-Five original React portfolio demos, each with public source code, clear documentation, a production build and unit tests.
+Six original portfolio demonstrations: five React apps and one TypeScript async UI lab, each with source code and automated logic tests.
 
 | Project | What it demonstrates | Source | Live demo |
 | --- | --- | --- | --- |
@@ -70,10 +72,37 @@ Five original React portfolio demos, each with public source code, clear documen
 | **CommerceX** | Responsive catalog, search, category filters, cart and simulated checkout | [Code](https://github.com/praveenkumarthota123/commercex) | [Open](https://praveenkumarthota123.github.io/commercex/) |
 | **Prism UI** | Reusable React components, design tokens, keyboard navigation, and light/dark themes | [Code](https://github.com/praveenkumarthota123/prism-ui) | [Open](https://praveenkumarthota123.github.io/prism-ui/) |
 | **FlowBoard** | Kanban board, task creation, search, status changes, drag-and-drop and persistence | [Code](https://github.com/praveenkumarthota123/flowboard) | [Open](https://praveenkumarthota123.github.io/flowboard/) |
+| **QueryLab** | TypeScript, debounced async search, cancellation, caching, pagination and error recovery | [Code](https://github.com/praveenkumarthota123/praveenkumarthota123.github.io) | [Open](https://praveenkumarthota123.github.io/querylab.html) |
 
-**Quality checks:** 17 passing unit tests across five repositories, with production builds and verified live-interaction smoke tests.
+**Quality checks:** 25 passing logic tests across the six demonstrations (17 React demo tests and 8 QueryLab tests), and live-interaction smoke tests.
 
 These AI-assisted portfolio demonstrations use sample data, local browser storage, and simulated services. They are not production client systems, and Answerly AI is not connected to a live language model.
+
+## Project previews
+
+| Answerly AI | NexDash |
+| --- | --- |
+| [![Answerly AI interface](https://praveenkumarthota123.github.io/answerly-ai.jpg)](https://praveenkumarthota123.github.io/answerly-ai/) | [![NexDash dashboard](https://praveenkumarthota123.github.io/nexdash.jpg)](https://praveenkumarthota123.github.io/nexdash/) |
+
+| CommerceX | FlowBoard |
+| --- | --- |
+| [![CommerceX catalog](https://praveenkumarthota123.github.io/commercex.jpg)](https://praveenkumarthota123.github.io/commercex/) | [![FlowBoard workspace](https://praveenkumarthota123.github.io/flowboard.jpg)](https://praveenkumarthota123.github.io/flowboard/) |
+
+[Explore Prism UI, QueryLab and the complete project gallery](https://praveenkumarthota123.github.io/#work).
+
+## GitHub activity
+
+<div align="center">
+
+![GitHub statistics](https://github-readme-stats.vercel.app/api?username=praveenkumarthota123&show_icons=true&title_color=1c3530&text_color=1c3530&bg_color=e9dfca&hide_border=true)
+
+![Most used languages](https://github-readme-stats.vercel.app/api/top-langs/?username=praveenkumarthota123&layout=compact&title_color=1c3530&text_color=1c3530&bg_color=e9dfca&hide_border=true)
+
+![Contribution streak](https://streak-stats.demolab.com?user=praveenkumarthota123&background=E9DFCA&ring=1C3530&fire=1C3530&currStreakLabel=1C3530&hide_border=true)
+
+</div>
+
+[View GitHub contributions](https://github.com/praveenkumarthota123#js-contribution-activity) · [Browse repositories](https://github.com/praveenkumarthota123?tab=repositories)
 
 ## Connect with me
 
