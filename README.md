@@ -1,6 +1,6 @@
 <div align="center">
 
-![Praveen Kumar Thota — Frontend Engineering](banner.svg)
+![Praveen Kumar Thota — Frontend Engineering](forest-cream-banner.svg)
 
 ### Frontend Developer · React.js · UI Engineering
 
