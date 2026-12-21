@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-labelledby="title desc">
+<title id="title">Praveen Kumar Thota | Frontend Developer</title><desc id="desc">React, JavaScript and UI engineering, with subtle animated accent lights.</desc>
+<defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#0b1228"/><stop offset="1" stop-color="#272052"/></linearGradient><linearGradient id="line"><stop stop-color="#6a9dfd"/><stop offset="1" stop-color="#a78bfa"/></linearGradient><pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#a2b8ed" opacity=".07"/></pattern></defs>
+<rect width="1200" height="300" rx="20" fill="url(#bg)"/><rect width="1200" height="300" rx="20" fill="url(#grid)"/>
+<g opacity=".55" fill="none" stroke="#6074bd" stroke-width="2"><path d="M920 58H1060L1140 138V248H965L880 163Z"/><path d="M958 82H1045L1114 151V222H979L907 152Z"/><path d="M1050 58V24M1140 138H1180M965 248V280M880 163H840"/></g>
+<circle cx="920" cy="58" r="7" fill="#a78bfa"><animate attributeName="opacity" values=".4;1;.4" dur="3s" repeatCount="indefinite"/></circle><circle cx="1140" cy="138" r="7" fill="#6a9dfd"><animate attributeName="opacity" values="1;.4;1" dur="3s" repeatCount="indefinite"/></circle>
+<text x="65" y="74" fill="#9db9ff" font-family="monospace" font-weight="700" font-size="20" letter-spacing="4">FRONTEND ENGINEERING</text>
+<text x="65" y="140" fill="#f8fafc" font-family="Arial,sans-serif" font-weight="700" font-size="49">Praveen Kumar Thota</text>
+<text x="65" y="184" fill="#c8d1e9" font-family="Arial,sans-serif" font-size="25">React.js  ·  JavaScript  ·  UI Development</text>
+<rect x="65" y="216" width="680" height="4" rx="2" fill="#39436a"/>
+<rect x="65" y="216" width="190" height="4" rx="2" fill="url(#line)"><animate attributeName="width" values="190;680;190" dur="6s" repeatCount="indefinite"/></rect>
+<text x="65" y="260" fill="#a9b3cc" font-family="Arial,sans-serif" font-size="18">Accessible interfaces. Maintainable code. Real projects.</text>
+</svg>
