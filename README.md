@@ -78,17 +78,61 @@ Six original portfolio demonstrations: five React apps and one TypeScript async 
 
 These AI-assisted portfolio demonstrations use sample data, local browser storage, and simulated services. They are not production client systems, and Answerly AI is not connected to a live language model.
 
-## Project previews
+## Selected work
 
-| Answerly AI | NexDash |
-| --- | --- |
-| [![Answerly AI interface](https://praveenkumarthota123.github.io/answerly-ai.jpg)](https://praveenkumarthota123.github.io/answerly-ai/) | [![NexDash dashboard](https://praveenkumarthota123.github.io/nexdash.jpg)](https://praveenkumarthota123.github.io/nexdash/) |
+### Answerly AI
+*Conversational AI interface*
 
-| CommerceX | FlowBoard |
-| --- | --- |
-| [![CommerceX catalog](https://praveenkumarthota123.github.io/commercex.jpg)](https://praveenkumarthota123.github.io/commercex/) | [![FlowBoard workspace](https://praveenkumarthota123.github.io/flowboard.jpg)](https://praveenkumarthota123.github.io/flowboard/) |
+**Engineering focus:** Responsive chat components, conversation history, persistent client-side state and simulated assistant responses.
 
-[Explore Prism UI, QueryLab and the complete project gallery](https://praveenkumarthota123.github.io/#work).
+[Explore repository ↗](https://github.com/praveenkumarthota123/answerly-ai) · [Live demo ↗](https://praveenkumarthota123.github.io/answerly-ai/)
+
+---
+
+### NexDash
+*Interactive business analytics*
+
+**Engineering focus:** KPI visualization, chart rendering, region and category filters, and CSV export.
+
+[Explore repository ↗](https://github.com/praveenkumarthota123/nexdash) · [Live demo ↗](https://praveenkumarthota123.github.io/nexdash/)
+
+---
+
+### CommerceX
+*Modern digital storefront*
+
+**Engineering focus:** Responsive product discovery, search and filtering, cart management and simulated checkout.
+
+[Explore repository ↗](https://github.com/praveenkumarthota123/commercex) · [Live demo ↗](https://praveenkumarthota123.github.io/commercex/)
+
+---
+
+### FlowBoard
+*Interactive workflow management*
+
+**Engineering focus:** Kanban task organization, drag-and-drop interactions, status transitions and persistent application state.
+
+[Explore repository ↗](https://github.com/praveenkumarthota123/flowboard) · [Live demo ↗](https://praveenkumarthota123.github.io/flowboard/)
+
+---
+
+### Prism UI
+*Reusable component system*
+
+**Engineering focus:** Design tokens, keyboard navigation, reusable React components and light/dark theme support.
+
+[Explore repository ↗](https://github.com/praveenkumarthota123/prism-ui) · [Live demo ↗](https://praveenkumarthota123.github.io/prism-ui/)
+
+---
+
+### QueryLab
+*Asynchronous interface engineering*
+
+**Engineering focus:** TypeScript, debounced search, request cancellation, caching, pagination and error recovery.
+
+[Explore repository ↗](https://github.com/praveenkumarthota123/praveenkumarthota123.github.io) · [Live demo ↗](https://praveenkumarthota123.github.io/querylab.html)
+
+[Explore the complete project gallery ↗](https://praveenkumarthota123.github.io/#work).
 
 ## GitHub activity
 
