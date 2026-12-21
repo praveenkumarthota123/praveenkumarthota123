@@ -1,6 +1,6 @@
 <div align="center">
 
-# Hi, I'm Praveen Kumar Thota 👋
+![Praveen Kumar Thota — Frontend Engineering](banner.svg)
 
 ### Frontend Developer · React.js · UI Engineering
 
@@ -57,19 +57,23 @@ Worked on AI evaluation and data annotation assignments across **Handshake AI, O
 | AI-powered conversational web assistant | Prompt submission, structured AI responses and conversation history | React, Tailwind CSS, Python, LLM API |
 | Responsive task & workflow dashboard | Reusable components, state filtering and mobile-first interfaces | React, JavaScript, Tailwind CSS |
 
-*Project experience is drawn from my resume. Public source repositories and demos are not yet available on this profile.*
+*The above project experience is described in my resume; the public portfolio demonstrations below are separate showcase implementations.*
 
-## Portfolio roadmap
+## Featured frontend projects
 
-I'm developing a frontend-focused public portfolio. Planned projects include:
+Five original React portfolio demos, each with public source code, clear documentation, a production build and unit tests.
 
-- **Answerly AI** — AI conversational application and responsive chat experience.
-- **NexDash** — Interactive analytics dashboard with filters and data visualization.
-- **CommerceX** — E-commerce storefront with product discovery and cart flows.
-- **Prism UI** — Accessible reusable React component library.
-- **FlowBoard** — Task and workflow management interface.
+| Project | What it demonstrates | Source | Live demo |
+| --- | --- | --- | --- |
+| **Answerly AI** | Responsive chat UI, conversation history, local storage and simulated AI responses | [Code](https://github.com/praveenkumarthota123/answerly-ai) | [Open](https://praveenkumarthota123.github.io/answerly-ai/) |
+| **NexDash** | Interactive KPIs, charts, region/category filters and CSV export | [Code](https://github.com/praveenkumarthota123/nexdash) | [Open](https://praveenkumarthota123.github.io/nexdash/) |
+| **CommerceX** | Responsive catalog, search, category filters, cart and simulated checkout | [Code](https://github.com/praveenkumarthota123/commercex) | [Open](https://praveenkumarthota123.github.io/commercex/) |
+| **Prism UI** | Reusable React components, design tokens, keyboard navigation, and light/dark themes | [Code](https://github.com/praveenkumarthota123/prism-ui) | [Open](https://praveenkumarthota123.github.io/prism-ui/) |
+| **FlowBoard** | Kanban board, task creation, search, status changes, drag-and-drop and persistence | [Code](https://github.com/praveenkumarthota123/flowboard) | [Open](https://praveenkumarthota123.github.io/flowboard/) |
 
-These are planned portfolio projects; repository and live demo links will be added as they become available.
+**Quality checks:** 17 passing unit tests across five repositories, with production builds and verified live-interaction smoke tests.
+
+These AI-assisted portfolio demonstrations use sample data, local browser storage, and simulated services. They are not production client systems, and Answerly AI is not connected to a live language model.
 
 ## Connect with me
 
