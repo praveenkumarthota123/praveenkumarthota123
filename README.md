@@ -94,11 +94,11 @@ These AI-assisted portfolio demonstrations use sample data, local browser storag
 
 <div align="center">
 
-![GitHub statistics](https://github-readme-stats.vercel.app/api?username=praveenkumarthota123&show_icons=true&title_color=1c3530&text_color=1c3530&bg_color=e9dfca&hide_border=true)
+![GitHub statistics](https://github-readme-stats.vercel.app/api?username=praveenkumarthota123&show_icons=true&title_color=1c3530&text_color=1c3530&bg_color=00000000&hide_border=true)
 
-![Most used languages](https://github-readme-stats.vercel.app/api/top-langs/?username=praveenkumarthota123&layout=compact&title_color=1c3530&text_color=1c3530&bg_color=e9dfca&hide_border=true)
+![Most used languages](https://github-readme-stats.vercel.app/api/top-langs/?username=praveenkumarthota123&layout=compact&title_color=1c3530&text_color=1c3530&bg_color=00000000&hide_border=true)
 
-![Contribution streak](https://streak-stats.demolab.com?user=praveenkumarthota123&background=E9DFCA&ring=1C3530&fire=1C3530&currStreakLabel=1C3530&hide_border=true)
+![Contribution streak](https://streak-stats.demolab.com?user=praveenkumarthota123&background=00000000&ring=1C3530&fire=1C3530&currStreakLabel=1C3530&hide_border=true)
 
 </div>
 
